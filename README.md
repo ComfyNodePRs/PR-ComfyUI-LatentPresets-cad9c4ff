@@ -1,6 +1,6 @@
-# Comfy Resolutions
+# ComfyUI Latent Presets
 
-Resolution preset selectors for ComfyUI
+Model-scope latent presets for ComfyUI
 
 > [!IMPORTANT]
 > This extension uses the `comfy_api.latest` v3 node API. It requires a
@@ -17,7 +17,7 @@ Resolution preset selectors for ComfyUI
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/bnwa/comfy_resolutions
+git clone https://github.com/bnwa/ComfyUI-LatentPresets
 ```
 
 No additional Python dependencies are required beyond ComfyUI itself.
@@ -26,7 +26,7 @@ No additional Python dependencies are required beyond ComfyUI itself.
 
 ## Nodes
 
-All nodes appear under the **Comfy Resolutions** category.
+All nodes appear under the **models/latent** category.
 
 ### Select SDXL Dimensions
 
@@ -139,14 +139,3 @@ and emits a pre-allocated empty latent using the 16-channel VAE latent space
 Each tier covers Square, Landscape/Portrait, Classic 4:3/3:4, Photo 3:2/2:3,
 16:9/9:16 Widescreen/Vertical, and 21:9/9:21 Ultrawide/Ultra-Tall.
 
----
-
-## Development
-
-Install with dev dependencies:
-
-```bash
-cd comfy_resolutions
-pip install -e ".[dev]"
-pre-commit install
-```

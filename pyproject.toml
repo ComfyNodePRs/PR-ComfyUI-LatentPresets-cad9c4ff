@@ -3,9 +3,9 @@ requires = ["setuptools>=70.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "comfy_resolutions"
+name = "ComfyUI-LatentPresets"
 version = "0.0.1"
-description = "Resolution preset selectors for ComfyUI"
+description = "Model-scoped latent presets for ComfyUI"
 authors = [
   {name = "Benoît Barberousse", email = "74591246+bnwa@users.noreply.github.com"}
 ]
@@ -30,17 +30,17 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/bnwa/comfy_resolutions"
-BugTracker = "https://github.com/bnwa/comfy_resolutions/issues"
-Documentation = "https://github.com/bnwa/comfy_resolutions/wiki"
+Repository = "https://github.com/bnwa/ComfyUI-LatentPresets"
+BugTracker = "https://github.com/bnwa/ComfyUI-LatentPresets/issues"
+Documentation = "https://github.com/bnwa/ComfyUI-LatentPresets/wiki"
 
 
 [tool.comfy]
 PublisherId = "bnwa"
-DisplayName = "Comfy Resolutions"
+DisplayName = "ComfyUI Latent Presets"
 Icon = ""
 Tags = ["dropdown", "selector", "dimensions", "sdxl", "flux.1 dev", "z-image", "latent", "utility"]
-Repository = "https://github.com/bnwa/comfy_resolutions"
+Repository = "https://github.com/bnwa/ComfyUI-LatentPresets"
 
 includes = []
 
